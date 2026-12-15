@@ -1,22 +1,19 @@
-
-# Dependências Node.js
+# Dependências
 node_modules/
 **/node_modules/
 
-# Variáveis de ambiente e credenciais
+# Variáveis de ambiente
 .env
 .env.*
 !.env.example
 
-# Ficheiros de registo
+# Logs
 *.log
 npm-debug.log*
 
 # Builds
 dist/
 build/
-
-# Cobertura de testes
 coverage/
 
 # Sistema operativo
@@ -24,10 +21,6 @@ coverage/
 Thumbs.db
 desktop.ini
 
-# Editor
+# Editores
 .vscode/
 .idea/
-
-# Ficheiros temporários
-*.tmp
-*.swp
