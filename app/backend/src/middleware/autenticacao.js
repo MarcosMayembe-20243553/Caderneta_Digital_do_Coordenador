@@ -1,5 +1,6 @@
 
 import { pool } from "../db.js";
+import { temPermissao } from "../permissoes.js";
 
 // Verificar se existe uma sessão autenticada
 export async function requireAuth(req, res, next) {
@@ -63,6 +64,19 @@ export function requireProfile(...perfisPermitidos) {
         const perfil = req.session?.utilizador?.perfil;
 
         if (!perfisPermitidos.includes(perfil)) {
+            return res.status(403).json({
+                mensagem: "Não tem permissão para realizar esta operação."
+            });
+        }
+
+        next();
+    };
+}
+
+// Verificar se o perfil tem a permissão (usar depois de requireAuth)
+export function requirePermissao(permissao) {
+    return (req, res, next) => {
+        if (!temPermissao(req.session?.utilizador?.perfil, permissao)) {
             return res.status(403).json({
                 mensagem: "Não tem permissão para realizar esta operação."
             });
