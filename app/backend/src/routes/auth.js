@@ -3,6 +3,7 @@ import express from "express";
 import bcrypt from "bcryptjs";
 import { pool } from "../db.js";
 import { requireAuth } from "../middleware/autenticacao.js";
+import { permissoesDe } from "../permissoes.js";
 
 const router = express.Router();
 
@@ -263,7 +264,8 @@ router.post("/logout", async (req, res) => {
 });
 router.get("/me", requireAuth, (req, res) => {
     return res.status(200).json({
-        utilizador: req.session.utilizador
+        utilizador: req.session.utilizador,
+        permissoes: permissoesDe(req.session.utilizador.perfil)
     });
 });
 export default router;
