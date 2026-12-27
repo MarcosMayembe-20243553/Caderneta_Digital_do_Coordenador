@@ -1,4 +1,5 @@
 // colunas: [{ chave: 'designacao', titulo: 'Turma' }]
+// Opcional em cada coluna: mostrar(linha), para formatar o valor ou colocar botões
 export function Tabela({ colunas, linhas, chaveLinha, vazio = 'Ainda não há registos.' }) {
   if (linhas.length === 0) return <p className="vazio">{vazio}</p>
 
@@ -16,7 +17,7 @@ export function Tabela({ colunas, linhas, chaveLinha, vazio = 'Ainda não há re
           {linhas.map((linha) => (
             <tr key={linha[chaveLinha]}>
               {colunas.map((coluna) => (
-                <td key={coluna.chave}>{linha[coluna.chave]}</td>
+                <td key={coluna.chave}>{coluna.mostrar ? coluna.mostrar(linha) : linha[coluna.chave]}</td>
               ))}
             </tr>
           ))}

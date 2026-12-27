@@ -3,6 +3,7 @@ export const CAMINHOS = {
   registo: '/registo',
   inicio: '/',
   turmas: '/turmas',
+  utilizadores: '/utilizadores',
   semPermissao: '/sem-permissao',
 }
 

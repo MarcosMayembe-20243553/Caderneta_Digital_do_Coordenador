@@ -61,6 +61,10 @@ form { display: flex; flex-direction: column; gap: 0.9rem; }
 .tabela-contentor { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; background: var(--superficie); }
 th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--linha); }
+.seccao { margin-bottom: 2rem; }
+h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
+.formulario-direccao { max-width: 24rem; margin-top: 1rem; }
+.accoes { display: flex; gap: 0.5rem; }
 
 @media (max-width: 700px) {
   .app { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
