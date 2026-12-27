@@ -1,16 +1,28 @@
-# React + Vite
+# Frontend — Caderneta Digital
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React + Vite + React Router.
 
-Currently, two official plugins are available:
+## Executar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Arrancar o backend: `cd ../backend && npm install && npm run dev` (porta 3000).
+2. Arrancar o frontend: `npm install && npm run dev` e abrir http://localhost:5173.
 
-## React Compiler
+## Estrutura
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```text
+src/
+├── api/          comunicação com o backend (client.js trata os erros)
+├── components/   ui/ (reutilizáveis), layout/ e LimiteDeErro
+├── context/      sessão do utilizador
+├── hooks/        useAuth, usePedido
+├── pages/        uma página por rota
+├── routes/       rotas, guardas de acesso e menu
+└── styles/       CSS global
+```
 
-## Expanding the Oxlint configuration
+## Acrescentar uma página
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. Criar as funções do pedido em `api/`.
+2. Criar a página em `pages/`, usando `Pagina` e `usePedido`.
+3. Acrescentar o caminho em `routes/caminhos.js` e a rota em `routes/AppRoutes.jsx`.
+4. Se aparecer no menu, acrescentar uma linha em `routes/navegacao.js`.
