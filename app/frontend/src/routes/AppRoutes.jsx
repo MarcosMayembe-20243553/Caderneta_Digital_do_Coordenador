@@ -7,6 +7,7 @@ import { InicioPage } from '../pages/InicioPage.jsx'
 import { NaoEncontradaPage } from '../pages/NaoEncontradaPage.jsx'
 import { SemPermissaoPage } from '../pages/SemPermissaoPage.jsx'
 import { TurmasPage } from '../pages/TurmasPage.jsx'
+import { UtilizadoresPage } from '../pages/UtilizadoresPage.jsx'
 import { useAuth } from '../hooks/useAuth.js'
 import { CAMINHOS, INICIO_POR_PERFIL } from './caminhos.js'
 import { EsperarSessao, RotaProtegida, SoVisitantes } from './Guardas.jsx'
@@ -39,6 +40,10 @@ export function AppRoutes() {
 
             <Route element={<RotaProtegida permissao="turmas:ver" />}>
               <Route path={CAMINHOS.turmas} element={<TurmasPage />} />
+            </Route>
+
+            <Route element={<RotaProtegida permissao="utilizadores:gerir" />}>
+              <Route path={CAMINHOS.utilizadores} element={<UtilizadoresPage />} />
             </Route>
 
             <Route path={CAMINHOS.semPermissao} element={<SemPermissaoPage />} />
