@@ -1,9 +1,8 @@
-
 # Caderneta Digital do Coordenador de Turno
 
 ## Sobre o projecto
 
-A **Caderneta Digital do Coordenador de Turno** é um sistema destinado a apoiar o registo e a gestão das ocorrências durante o turno escolar.
+A **Caderneta Digital do Coordenador de Turno** é uma aplicação web destinada a apoiar o registo e a gestão das ocorrências durante o turno escolar.
 
 O sistema pretende substituir ou complementar os registos manuais, permitindo organizar informações sobre turmas, alunos, ocorrências e medidas aplicadas.
 
@@ -21,17 +20,46 @@ Desenvolver uma aplicação que facilite o acompanhamento das ocorrências escol
 - **Gestão de medidas:** registar as medidas aplicadas em consequência das ocorrências.
 - **Histórico individual:** consultar o histórico de ocorrências e medidas de cada aluno.
 
-## Tecnologias
+## Tecnologias utilizadas
 
-As tecnologias utilizadas serão documentadas nesta secção após a sua definição pelo grupo.
+### Frontend
+- **React:** desenvolvimento da interface de utilizador.
+- **Vite:** ferramenta de desenvolvimento e compilação.
+- **React Router:** gestão da navegação e das rotas.
+- **Oxlint:** análise estática do código.
+
+### Backend
+- **Node.js:** ambiente de execução do JavaScript no servidor.
+- **Express:** framework para construção da API.
+- **bcryptjs:** criação e verificação de hashes de palavras-passe.
+- **express-session:** gestão de sessões dos utilizadores.
+- **connect-pg-simple:** armazenamento das sessões no PostgreSQL.
+- **CORS:** configuração da comunicação entre frontend e backend.
+- **dotenv:** gestão de variáveis de ambiente.
+
+### Base de dados
+- **PostgreSQL:** sistema de gestão de base de dados relacional.
+- **node-postgres (pg):** biblioteca de comunicação entre Node.js e PostgreSQL.
+
+### Ferramentas de desenvolvimento e gestão
+- **Git:** controlo de versões.
+- **GitHub:** alojamento do repositório e colaboração.
+- **GitHub Projects:** gestão das Issues, tarefas e Sprints.
+- **npm:** gestão das dependências e execução dos scripts.
 
 ## Estrutura do projecto
 
 ```text
-caderneta-digital/
+Caderneta_Digital_do_Coordenador/
 │
-├── README.md
-├── processo.md
+├── app/
+│   ├── backend/
+│   ├── database/
+│   └── frontend/
+│
+├── docs/
+│   └── requisitos.md
+│
 ├── sprints/
 │   ├── sprint-1.md
 │   ├── sprint-2.md
@@ -39,17 +67,15 @@ caderneta-digital/
 │   ├── sprint-4.md
 │   └── sprint-5.md
 │
-├── docs/
-│   └── requisitos.md
-│
-└── src/
+├── README.md
+└── processo.md
 ```
 
 ## Organização do trabalho
 
-O projecto será desenvolvido seguindo uma abordagem Scrum, com Sprints, Product Backlog, Sprint Backlog, reuniões diárias, revisões e retrospectivas.
+O projecto é desenvolvido seguindo uma abordagem Scrum, com organização do Product Backlog, planeamento das Sprints, acompanhamento das tarefas, revisões e retrospectivas.
 
-O acompanhamento das tarefas será realizado através do **GitHub Projects**, utilizando Issues, etiquetas, responsáveis e estados.
+O acompanhamento do trabalho é realizado através do **GitHub Projects**, utilizando Issues, responsáveis, etiquetas, prioridades e estados.
 
 ## Equipa
 
