@@ -4,6 +4,7 @@ import { CAMINHOS } from './caminhos.js'
 const ITENS = [
   { rotulo: 'Início', caminho: CAMINHOS.inicio },
   { rotulo: 'Turmas', caminho: CAMINHOS.turmas, permissao: 'turmas:ver' },
+  { rotulo: 'Alunos', caminho: '/alunos', permissao: 'alunos:ver' },
   { rotulo: 'Utilizadores', caminho: CAMINHOS.utilizadores, permissao: 'utilizadores:gerir' },
 ]
 

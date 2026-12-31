@@ -6,6 +6,12 @@ import { RegistoPage } from '../pages/auth/RegistoPage.jsx'
 import { InicioPage } from '../pages/InicioPage.jsx'
 import { NaoEncontradaPage } from '../pages/NaoEncontradaPage.jsx'
 import { SemPermissaoPage } from '../pages/SemPermissaoPage.jsx'
+import { AlunosPage } from '../pages/AlunosPage.jsx'
+import { AlunoDetalhesPage } from '../pages/AlunoDetalhesPage.jsx'
+import { AlunoFormPage } from '../pages/AlunoFormPage.jsx'
+import { TurmaDetalhesPage } from '../pages/TurmaDetalhesPage.jsx'
+import { TurmaFormPage } from '../pages/TurmaFormPage.jsx'
+import { CadastrosPage } from '../pages/CadastrosPage.jsx'
 import { TurmasPage } from '../pages/TurmasPage.jsx'
 import { UtilizadoresPage } from '../pages/UtilizadoresPage.jsx'
 import { useAuth } from '../hooks/useAuth.js'
@@ -44,6 +50,26 @@ export function AppRoutes() {
 
             <Route element={<RotaProtegida permissao="utilizadores:gerir" />}>
               <Route path={CAMINHOS.utilizadores} element={<UtilizadoresPage />} />
+            </Route>
+
+            <Route element={<RotaProtegida permissao="turmas:ver" />}>
+              <Route path="/turmas/:id" element={<TurmaDetalhesPage />} />
+            </Route>
+
+            <Route element={<RotaProtegida permissao="turmas:gerir" />}>
+              <Route path="/turmas/nova" element={<TurmaFormPage />} />
+              <Route path="/turmas/:id/editar" element={<TurmaFormPage />} />
+              <Route path="/turmas/cadastros" element={<CadastrosPage />} />
+            </Route>
+
+            <Route element={<RotaProtegida permissao="alunos:ver" />}>
+              <Route path="/alunos" element={<AlunosPage />} />
+              <Route path="/alunos/:id" element={<AlunoDetalhesPage />} />
+            </Route>
+
+            <Route element={<RotaProtegida permissao="alunos:gerir" />}>
+              <Route path="/alunos/novo" element={<AlunoFormPage />} />
+              <Route path="/alunos/:id/editar" element={<AlunoFormPage />} />
             </Route>
 
             <Route path={CAMINHOS.semPermissao} element={<SemPermissaoPage />} />

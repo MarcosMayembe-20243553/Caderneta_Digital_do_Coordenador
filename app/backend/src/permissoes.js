@@ -3,7 +3,9 @@ export const PERMISSOES = Object.freeze({
     COORDENADOR: Object.freeze([
         "utilizadores:gerir",
         "turmas:ver",
-        "turmas:gerir"
+        "turmas:gerir",
+        "alunos:ver",
+        "alunos:gerir"
     ]),
     DIRECCAO: Object.freeze(["turmas:ver"]),
     PROFESSOR: Object.freeze(["turmas:ver"])
