@@ -26,7 +26,7 @@ export function AppLayout() {
         <strong className="marca">Caderneta Digital</strong>
         <nav aria-label="Principal">
           {navegacaoPara(permissoes).map((item) => (
-            <NavLink key={item.caminho} to={item.caminho} end>
+            <NavLink key={item.caminho} to={item.caminho} end={item.caminho === '/'}>
               {item.rotulo}
             </NavLink>
           ))}

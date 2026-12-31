@@ -46,7 +46,7 @@ a { color: var(--tinta); }
 /* Componentes */
 form { display: flex; flex-direction: column; gap: 0.9rem; }
 .campo { display: flex; flex-direction: column; gap: 0.25rem; }
-.campo input { font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--linha); border-radius: 4px; }
+.campo input, .campo select { font: inherit; padding: 0.55rem 0.7rem; border: 1px solid var(--linha); border-radius: 4px; }
 .botao { font: inherit; padding: 0.55rem 1rem; border-radius: 4px; border: 1px solid var(--tinta); cursor: pointer; }
 .botao--primario { background: var(--tinta); color: #fff; }
 .botao--secundario { background: var(--superficie); color: var(--tinta); }
@@ -64,6 +64,13 @@ th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(
 .seccao { margin-bottom: 2rem; }
 h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
 .formulario-direccao { max-width: 24rem; margin-top: 1rem; }
+.formulario { max-width: 28rem; margin-bottom: 1.5rem; }
+.pesquisa { flex-direction: row; align-items: flex-end; }
+.pesquisa .campo { flex: 1; }
+.ligacoes { display: flex; flex-wrap: wrap; gap: 1rem; }
+fieldset { display: flex; flex-direction: column; gap: 0.6rem; border: 1px solid var(--linha); border-radius: 4px; }
+dt { color: var(--suave); }
+dd { margin: 0 0 0.5rem; }
 .accoes { display: flex; gap: 0.5rem; }
 
 @media (max-width: 700px) {

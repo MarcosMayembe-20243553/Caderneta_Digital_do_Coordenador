@@ -9,6 +9,7 @@ import connectPgSimple from "connect-pg-simple";
 import { pool } from "./db.js";
 import authRoutes from "./routes/auth.js";
 import turmaRoutes from "./routes/turmas.js";
+import alunoRoutes from "./routes/alunos.js";
 import { turnoRoutes, cursoRoutes, classeRoutes } from "./routes/catalogos.js";
 
 dotenv.config();
@@ -51,6 +52,7 @@ app.use("/turnos", turnoRoutes);
 app.use("/cursos", cursoRoutes);
 app.use("/classes", classeRoutes);
 app.use("/turmas", turmaRoutes);
+app.use("/alunos", alunoRoutes);
 
 // Rota principal
 app.get("/", (req, res) => {
